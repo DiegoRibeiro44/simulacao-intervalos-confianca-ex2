@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Saidas geradas (os arquivos *_original sao referencia e ficam versionados)
+data/processed/
+outputs/graf_ex2.png
+outputs/resumo_ex2.txt
