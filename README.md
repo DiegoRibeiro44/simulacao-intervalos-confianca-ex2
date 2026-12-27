@@ -55,3 +55,7 @@ Para habilitar a exportação `.xlsx` (opcional): `install.packages("openxlsx")`
 - `data/processed/base_ex2.csv` (e `base_ex2.xlsx`, se `openxlsx`);
 - `outputs/graf_ex2.png` — cobertura dos intervalos;
 - `outputs/resumo_ex2.txt` — cobertura percentual (próxima de 90%).
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
